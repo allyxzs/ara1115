@@ -1,0 +1,18 @@
+[package]
+name = "ara1115"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1115 Mental Health Companion - local routines, check-ins and guided breathing, no external crates. Not therapy."
+license = "MIT"
+
+[lib]
+name = "ara1115"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1115"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
